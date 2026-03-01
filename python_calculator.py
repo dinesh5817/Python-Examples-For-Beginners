@@ -5,27 +5,22 @@
 
 # Asking for the operator, first number and second number of the calculation process
 operator = input("Enter an operator (+ - * /): ")
-num1 = float("Enter the 1st number: ")
-num2 = float("Enter the 2nd number: ")
+num1 = float(input("Enter the 1st number: "))
+num2 = float(input("Enter the 2nd number: "))
 
 # Applying if-else conditions
 
-# Here the operator is '+' (Addition)
 if operator == "+":
     result = num1 + num2
-    print(round(result))
-
-# Here the operator is '-' (Subtraction)
+    print(result)
 elif operator == "-":
     result = num1 - num2
-    print(round(result))
-
-# Here the operator is '*' (Multiplication)
+    print(result)
 elif operator == "*":
     result = num1 * num2
-    print(round(result))
-
-# Here the operator is '/' (Division)
+    print(result)
 elif operator == "/":
     result = num1 / num2
-    print(round(result))
+    print(result)
+else:
+    print(f"{operator} is not valid")
